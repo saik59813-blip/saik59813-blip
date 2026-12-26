@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**saik59813-blip/saik59813-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Hi, I'm Sai Krishna 👋
 
-Here are some ideas to get you started:
+  I'm a student interested in Cyber Security and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  Interested in Cyber Security and Ethical Hacking.
+  Currently learning Python, Linux and Networking.
+  Exploring how to find vulnerabilities and secure systems.
+  Always trying to learn new things and improve my skills.
+ Tech I'm Exploring
+  Python
+  Linux
+  Networking
+  Cyber Security
+
+My Goal
+To build my skills in Cyber Security and become a better security professional.
+
+Keep Learning, Keep Exploring
